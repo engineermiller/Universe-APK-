@@ -1,0 +1,15 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.universe.game'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.universe.game'
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName '3.1'
+    }
+    buildTypes { release { minifyEnabled false } }
+    aaptOptions { noCompress 'mp3' }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
